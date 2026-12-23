@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 490" fill="none" stroke="#172C24" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="296" cy="454" rx="175" ry="10" fill="#172C24" stroke="none"/>
+<!-- legs -->
+<path stroke-width="26" d="M252 291Q254 349 193 394M333 292Q326 358 392 396"/>
+<!-- sneakers -->
+<g id="shoe" transform="translate(190 389) rotate(13)">
+<path fill="white" d="M-24-12Q-17-26-5-18L22-4Q30 0 25 11L19 44Q18 54 4 55H-84Q-99 54-94 35Q-90 11-50 8L-32 6Z"/>
+<path d="M-94 38Q-51 44 21 38M-34 8L-26 19M-47 10L-40 21M-15-9L15 6"/>
+<path stroke="#76B900" stroke-width="8" d="M-3 19L6 20"/>
+</g>
+<g transform="translate(390 388) rotate(-12) scale(-1 1)">
+<path fill="white" d="M-24-12Q-17-26-5-18L22-4Q30 0 25 11L19 44Q18 54 4 55H-84Q-99 54-94 35Q-90 11-50 8L-32 6Z"/>
+<path d="M-94 38Q-51 44 21 38M-34 8L-26 19M-47 10L-40 21M-15-9L15 6"/>
+<path stroke="#76B900" stroke-width="8" d="M-3 19L6 20"/>
+</g>
+<path stroke-width="24" d="M388 239Q482 290 490 166M184 247Q104 249 126 319"/>
+<!-- bubble -->
+<g transform="rotate(-8 290 210)">
+<path fill="#172C24" d="M163 183Q163 109 239 109H358Q432 109 432 184V244Q432 317 358 317H281L214 350Q204 354 207 344L216 314Q163 301 163 244Z"/>
+<path fill="#76B900" d="M155 174Q155 100 231 100H350Q424 100 424 175V235Q424 308 350 308H273L206 341Q196 345 199 335L208 305Q155 292 155 235Z"/>
+<g fill="white" stroke="none"><ellipse cx="248" cy="177" rx="15" ry="30"/><ellipse cx="322" cy="177" rx="15" ry="30"/></g>
+<path stroke="white" stroke-width="12" d="M225 223C249 263 314 272 349 223"/>
+<path stroke="white" stroke-width="8" d="M216 229L231 216M341 216L357 228"/>
+</g>
+<!-- peace -->
+<g transform="rotate(12 494 133)" fill="#fff">
+<rect x="462" y="156" width="63" height="26" rx="13"/>
+<path d="M469 162C445 145 442 122 452 106Q456 99 466 100L444 47C435 24 460 16 470 37L490 85L501 28C506 3 535 10 529 36L518 94Q536 90 538 109Q552 115 543 136Q538 154 515 163Z"/>
+<path d="M465 101Q502 94 503 113Q503 124 478 127Q489 132 489 145M518 94Q501 98 505 117Q512 130 528 112L538 109M517 122Q521 141 540 129"/>
+</g>
+<!-- laptop -->
+<g transform="rotate(7 133 295)">
+<path fill="white" d="M106 313Q87 345 127 357Q164 370 182 331Z"/>
+<path fill="#ECF5DC" d="M61 328L19 228Q15 216 28 216H151Q163 216 167 227L205 315H246Q255 315 250 323Q247 331 232 331H69Q62 331 61 328Z"/>
+<path d="M205 315H59"/>
+<path d="M92 256L80 266L99 275M125 256L144 265L133 275M111 252L112 279" stroke-width="6"/>
+</g>
+<!-- sparks -->
+<path fill="#76B900" stroke-width="4" d="M105 58Q109 96 142 101Q111 105 105 142Q100 106 68 101Q101 96 105 58ZM500 297Q504 326 530 330Q503 335 500 364Q494 335 469 330Q495 325 500 297Z"/>
+<path d="M235 64L223 34M258 59L263 25M278 67L295 45M552 66L570 53M554 83L574 82M43 374L69 360M59 393L77 374" stroke-width="6"/>
+</svg>
