@@ -1,2 +1,2 @@
-// WhatsApp internacional, solo dígitos. Para Perú, escribe 51 seguido de los 9 dígitos.
-window.TUBRODER_WHATSAPP = "";
+// Número de WhatsApp Business con código de país. Mantener sincronizados los enlaces de respaldo del HTML.
+window.TUBRODER_WHATSAPP = "51935060005";
