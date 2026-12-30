@@ -16,10 +16,10 @@ footer.bar{height:auto;min-height:112px;padding:24px 0}
 .redes a:hover,.redes a:focus-visible{background:var(--lime);color:var(--ink)}
 .redes svg{width:23px;height:23px}
 @media(max-width:740px){footer.bar{display:grid;grid-template-columns:1fr auto;row-gap:20px}.redes{grid-area:2/1/3/3;justify-content:center;gap:18px}}
-.correo{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;min-height:44px}
-.correo svg{width:20px;height:20px;color:var(--text-accent)}
-.correo:hover,.correo:focus-visible{text-decoration:underline;text-underline-offset:4px}
-@media(max-width:960px){footer.bar{display:grid;grid-template-columns:1fr auto;row-gap:12px}.correo{grid-area:2/1/3/3;justify-self:center}.redes{grid-area:3/1/4/3;justify-content:center}}
+.contactos-pie{display:flex;flex-direction:column;align-items:flex-start}.contactos-pie a{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;min-height:44px}
+.contactos-pie svg{width:20px;height:20px;color:var(--text-accent)}
+.contactos-pie a:hover,.contactos-pie a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:960px){footer.bar{display:grid;grid-template-columns:1fr auto;row-gap:12px}.contactos-pie{grid-area:2/1/3/3;align-items:center;justify-self:center}.redes{grid-area:3/1/4/3;justify-content:center}}
 
 </style>
 <style>h1{font-size:clamp(51px,7vw,95px)} @media(max-width:740px){h1{font-size:clamp(40px,13vw,82px)}}
@@ -101,7 +101,8 @@ article a{margin-top:0}
 <section class="end block"><div class="wrap"><h2>¿Nos mandas un audio?</h2><a class="pill" data-contact="Tengo una idea para mi negocio. ¿Les puedo mandar un audio?" href="https://wa.me/51935060005?text=%C2%A1Hola%2C%20TuBroder!%20Tengo%20una%20idea%20para%20mi%20negocio.%20%C2%BFLes%20puedo%20mandar%20un%20audio%3F" target="_blank" rel="noopener noreferrer"><svg><use href="#wa"/></svg> Escríbenos por WhatsApp</a></div></section>
 </main>
 <footer class="wrap bar"><a class="logo" href="#inicio"><img src="isotipo.svg" alt=""><span>tu<span>broder</span></span></a>
-<a class="correo" href="mailto:contacto.tubroder@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>contacto.tubroder@gmail.com</a>
+<div class="contactos-pie"><a class="correo" href="mailto:contacto.tubroder@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>contacto.tubroder@gmail.com</a>
+<a class="whatsapp-pie" data-contact href="https://wa.me/51935060005" target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp al +51 935 060 005"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#wa"/></svg>+51 935 060 005</a></div>
 <div class="redes" role="group" aria-label="Redes sociales de TuBroder">
 <a href="https://www.instagram.com/tubroder.oficial/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.6"/><circle cx="17.7" cy="6.4" r="1.35" fill="currentColor" stroke="none"/></svg></a>
 <a href="https://www.tiktok.com/@tubroder.oficial" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M13 2h3.7a5.5 5.5 0 0 0 5.4 5.4V11a9 9 0 0 1-5.4-1.8v7a6.9 6.9 0 1 1-6-6.9V13a3.25 3.25 0 1 0 2.3 3.1Z"/></svg></a>
